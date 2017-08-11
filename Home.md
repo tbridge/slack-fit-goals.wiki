@@ -25,6 +25,8 @@ We're hanging out in #fitness on the Mac Admins Slack
 
 Edit this page below to add your name, Slack handle, or some other way of identifying yourself!
 
+* tbridge [(Tom Bridge)](https://twitter.com/tbridge)
+
 # When is Check-In?
 
 Check-in is Thursday at noon, local to your timezone.
