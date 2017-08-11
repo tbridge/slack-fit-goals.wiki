@@ -16,3 +16,15 @@ The best goals are quantifiable and data-driven. While "did I feel good today?" 
 # Check-In Weekly
 
 While daily data points are often critical to any goal-setting endeavor, any single day may not be representative of your progress. A weekly check-in that allows some flexibility, and averaging of metrics that have individual variation, like weight, gives you a rolling progress report.
+
+# Where Do We Talk About This Stuff?
+
+We're hanging out in #fitness on the Mac Admins Slack
+
+# Who's Participating?
+
+Edit this page below to add your name, Slack handle, or some other way of identifying yourself!
+
+# When is Check-In?
+
+Check-in is Thursday at noon, local to your timezone.
