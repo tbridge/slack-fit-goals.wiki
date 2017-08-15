@@ -26,6 +26,7 @@ We're hanging out in #fitness on the Mac Admins Slack
 Edit this page below to add your name, Slack handle, or some other way of identifying yourself!
 
 * tbridge [(Tom Bridge)](https://twitter.com/tbridge)
+* patgmac [(Patrick Gallagher)](https://twitter.com/patgmac)
 
 # When is Check-In?
 
